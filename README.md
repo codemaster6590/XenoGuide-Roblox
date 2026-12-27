@@ -9,9 +9,15 @@ Some common resources include the following:
  - [weao.xyz](weao.xyz), A website that tracks available exploits and provides links to related resources. Always verify links before downloading.  
  - [scriptblox.com](scriptblox.com), a platform for browsing and sharing Roblox scripts. Scripts are user-submitted and should never be assumed safe.
 # 2. Installation
+
 1. Head to [xeno.nz](xeno.nz) and select "Download Xeno"
-<!-- image of the website front page here -->
-2. Select "download Now"
-<!-- image of the download button page -->
-3. Select LootLabs (Honestly, none of the available options are particularly great 😭)
-<!-- image of the page -->
+
+![Front page](FrontPage.png)
+
+4. Select "download Now"
+
+![Secondary page](SecondaryPage.png)
+
+6. Select LootLabs (Honestly, none of the available options are particularly great 😭)
+   
+![3rd page](ThirdPage.png)
